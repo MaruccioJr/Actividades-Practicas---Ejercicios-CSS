@@ -1,0 +1,21 @@
+#cabecera {
+    background-color: #34495e;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    padding: 15px;
+    text-align: center;
+}
+#cuerpo {
+    background-color: #ecf0f1;
+    color: #2c3e50;
+    font-family: Verdana, sans-serif;
+    padding: 20px;
+}
+#pie {
+    background-color: #34495e;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    padding: 10px;
+    text-align: center;
+    font-size: 12px;
+}
